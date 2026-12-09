@@ -7,16 +7,13 @@
 
 #include "unity_fixture.h"
 
-static void runAllTests(void)
-{
-    RUN_TEST_GROUP(UnityFixture);
-    RUN_TEST_GROUP(UnityCommandOptions);
-    RUN_TEST_GROUP(LeakDetection);
-    RUN_TEST_GROUP(InternalMalloc);
+static void runAllTests(void) {
+  RUN_TEST_GROUP(UnityFixture);
+  RUN_TEST_GROUP(UnityCommandOptions);
+  RUN_TEST_GROUP(LeakDetection);
+  RUN_TEST_GROUP(InternalMalloc);
 }
 
-int main(int argc, const char* argv[])
-{
-    return UnityMain(argc, argv, runAllTests);
+int main(int argc, const char *argv[]) {
+  return UnityMain(argc, argv, runAllTests);
 }
-
