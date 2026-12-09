@@ -85,7 +85,8 @@ jobs:
           scan-args: |-
             --recursive
             --format=sarif
-            --output=osv-scanner.sarif
+            --output-file=osv-scanner.sarif
+            --allow-no-lockfiles
             ./
 
       - name: Upload to code scanning
