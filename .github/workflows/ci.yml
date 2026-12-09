@@ -201,7 +201,7 @@ jobs:
           # Use-after-free, buffer overflow, leaks, and undefined behaviour
           # such as signed overflow or a misaligned load. These two combine,
           # and together they are the highest-value configuration.
-          - sanitizer: address,undefined
+          - sanitizer: [address, undefined]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
